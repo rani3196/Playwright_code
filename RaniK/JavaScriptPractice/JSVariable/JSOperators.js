@@ -29,11 +29,73 @@ let f = 30
 let g = 40
 console.log((d+e+f+g) / 4)
 let Procost  = 500;
-let sellingPri = 750;
-let profitPro  = sellingPri -Procost
- console.log(profitPro)
+
+let sellingPrice = 850;
+let profitamt  = sellingPrice -Procost  
+
+ let sellingPri = 750;
+ 
+ let profitPrice  = sellingPri -Procost
+
+ console.log(profitPrice)
+
+ //console.log("Assignment operators")
+ //= : Assignment Operator 
+ // += : Add and assign operator
+ // -= : Subtract and assign operator
+ // *= : Multiply and assign operator
+ // /= : Divide and assign operator
+ // %= : Modulo and assign operator
+ // **= : Exponential and assign operator
+
+ console.log("Assignment operators output")
+
+ let r =40;
+ console.log(r)
+r+=50 // r+50 
+console.log(r)
+r-=20
+console.log(r)
+r*=10
+console.log(r)
+r/=3
+console.log(r)
+r%=2
+console.log(r)
+r**2
+console.log(r)
+
+console.log("Comparison operators")
+// == : Equal to operator : compares only values
+// === : Strict equal to operator : compares both values and types
+// != : Not equal to operator: compares only values
+// !== : Strict not equal to operator : compares both values and types
+// > : Greater than operator : compares values
+// < : Less than operator : compares values
+// >= : Greater than or equal to operator : compares values
+// <= : Less than or equal to operator : compares values
+
+let m = "11"
+var n =11
+console.log("m==n : " , m==n)
+console.log("m===n : " , m===n)
+
+console.log("m!=n : " , m!=n)
+console.log("m!==n : " , m!==n)
+
+let o = 40 ;
+let p =40;
+console.log("o>=p : " , o>=p)
+console.log("o<=p : " , o<=p)
+
+console.log("Logical operators")
+
+console.log("&& : " ,m>=n && n>=p )
+console.log("|| : " , m<=p || n>=p)
 
 
 
+
+    
 
 
