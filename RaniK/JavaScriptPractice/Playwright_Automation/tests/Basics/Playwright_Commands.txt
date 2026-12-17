@@ -1,0 +1,120 @@
+
+========================================
+       PLAYWRIGHT COMMAND CHEAT SHEET
+========================================
+
+1. INSTALLATION
+----------------------------------------
+npm init playwright@latest
+npm install -D @playwright/test
+npx playwright install
+npx playwright install chromium
+npx playwright install firefox
+npx playwright install webkit
+
+2. RUN TESTS
+----------------------------------------
+npx playwright test
+npx playwright test --ui
+npx playwright test --headed
+npx playwright test --debug
+npx playwright test --workers=1
+npx playwright test --workers=4
+
+3. RUN SPECIFIC TEST FILE
+----------------------------------------
+npx playwright test tests/login.spec.js
+npx playwright test tests/home.spec.js
+npx playwright test login.spec.js
+
+4. RUN TESTS BY BROWSER
+----------------------------------------
+npx playwright test --project=chromium
+npx playwright test --project=firefox
+npx playwright test --project=webkit
+
+5. RUN TESTS BY NAME
+----------------------------------------
+npx playwright test -g "login"
+npx playwright test -g "should login"
+npx playwright test -g "checkout"
+
+6. BROWSER OPTIONS
+----------------------------------------
+npx playwright test --headed
+npx playwright test --browser=chromium
+npx playwright test --browser=firefox
+npx playwright test --browser=webkit
+
+7. TEST REPORTS
+----------------------------------------
+npx playwright show-report
+npx playwright test --reporter=list
+npx playwright test --reporter=line
+npx playwright test --reporter=html
+npx playwright test --reporter=allure-playwright
+
+8. CODE GENERATION
+----------------------------------------
+npx playwright codegen
+npx playwright codegen https://google.com
+npx playwright codegen --browser chromium
+npx playwright codegen --device="iPhone 13"
+npx playwright codegen --save-storage=auth.json
+
+9. TRACE VIEWER
+----------------------------------------
+npx playwright show-trace trace.zip
+npx playwright test --trace on
+npx playwright test --trace retain-on-failure
+
+10. SCREENSHOTS
+----------------------------------------
+npx playwright test --update-snapshots
+
+11. TEST EXECUTION OPTIONS
+----------------------------------------
+npx playwright test --repeat-each=3
+npx playwright test --retries=2
+npx playwright test --last-failed
+npx playwright test --max-failures=1
+npx playwright test --forbid-only
+
+12. PROJECT & CONFIGURATION
+----------------------------------------
+npx playwright test --list
+npx playwright test --config=playwright.config.js
+npx playwright test --grep="smoke"
+npx playwright test --grep-invert="skip"
+
+13. PLAYWRIGHT VERSION
+----------------------------------------
+npx playwright --version
+npm list @playwright/test
+npm update @playwright/test
+
+14. OTHER USEFUL COMMANDS
+----------------------------------------
+npx playwright test --help
+npx playwright install --with-deps
+npx playwright uninstall
+npx playwright clear-cache
+
+
+15-Command to execute  TC with specific browser in headed mode
+npx playwright test --debug --headed --project=chromium
+
+16-Command to execute specific TC
+ npx playwright test -g "Enter Personal Details in dummy website" --debug --headed --project=chromium
+
+ 17-command to execute file with filename
+ npx playwright test Second_Testfile.spec.ts --headed --project=chromium
+ 
+
+
+
+
+
+========================================
+           END OF COMMANDS
+========================================

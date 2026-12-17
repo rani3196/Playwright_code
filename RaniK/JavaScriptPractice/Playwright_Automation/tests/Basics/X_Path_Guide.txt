@@ -1,0 +1,235 @@
+In Playwright / Selenium automation, XPath is used to locate web elements such as buttons, text boxes, links, and dropdowns on a web page.
+
+There are two types of XPath:
+1. Absolute XPath
+Definition: Absolute XPath is a complete XPath expression that starts from the root node (html) and follows the entire path to reach a particular web element.
+- Starts with a single forward slash /.
+- Represents the complete path from the root element.
+- If the webpage structure changes, the XPath may break.
+- It is less reliable for automation.
+Example:
+/html/body/div[1]/div[2]/form/input[1]
+
+
+2. Relative XPath
+Definition: Relative XPath is an XPath expression that directly locates a web element using its attributes, text, or other properties, without starting from the root node.
+- Starts with a double forward slash //.
+- Does not depend on the complete HTML structure.
+- More flexible and reliable for automation.
+- Preferred in Selenium and Playwright automation.
+Examples:
+//input[@id='username']
+
+
+//button[text()='Login']
+
+
+//input[@name='email']
+
+1. XPath using Single Attribute
+Definition: Locating an element using one HTML attribute and its value.
+
+Syntax:
+//tagname[@attribute='value']
+
+
+Example:
+//input[@id='username']
+
+
+2. XPath using Multiple Attributes
+Definition: Locating an element using two or more attributes to identify it uniquely.
+
+Syntax:
+//tagname[@attribute1='value1' and @attribute2='value2']
+
+
+Example:
+//input[@type='text' and @name='email']
+
+
+3. XPath using and operator
+Definition: The and operator is used when all specified conditions must be true to identify an element.
+
+Example:
+//input[@type='text' and @id='username']
+
+
+4. XPath using or operator
+Definition: The or operator is used when at least one of the specified conditions must be true.
+
+Example:
+//input[@id='username' or @name='user']
+
+
+5. XPath using contains()
+Definition: The contains() function is used to locate an element when an attribute value or text contains a particular word or substring.
+
+Syntax:
+//tagname[contains(@attribute,'value')]
+//tagname[contains(text(),'partialtextvalue')]
+
+
+Example:
+//input[contains(@id,'user')]
+
+
+6. XPath using starts-with()
+Definition: The starts-with() function is used to locate an element when an attribute value starts with a particular text.
+
+Syntax:
+//tagname[starts-with(@attribute,'value')]
+
+
+Example:
+//input[starts-with(@id,'user')]
+
+
+7. XPath using text()
+Definition: The text() function is used to locate an element based on its visible text.
+
+Syntax:
+//tagname[text()='value']
+
+
+Example:
+//button[text()='Login']
+
+
+8. XPath using normalize-space()
+Definition: The normalize-space() function removes leading and trailing spaces and reduces multiple spaces between words to a single space.
+
+Example:
+//button[normalize-space()='Login']
+
+
+9. XPath using last()
+Definition: The last() function selects the last element from a group of matching elements.
+
+Example:
+(//input[@type='text'])[last()]
+
+
+10. XPath using position()
+Definition: The position() function selects an element based on its position in a group of matching elements.
+
+Example:
+(//input[@type='text'])[position()=2]
+
+
+11. XPath using index
+Definition: Indexing is used to select a particular element from multiple matching elements.
+
+Example:
+(//button)[1]
+
+
+Note: XPath indexing starts from 1, not 0.
+
+//**************************************************************************//
+
+3. XPath Axes
+Definition: XPath axes are used to locate elements based on their relationship with other elements in the DOM (Document Object Model).
+
+There are 13 commonly defined XPath axes.
+1. Parent
+
+Selects the immediate parent of the current element.
+//input[@id='email']/parent::div
+
+
+
+2. Child
+
+Selects the direct child elements of the current element.
+//div[@id='login']/child::input
+
+
+
+3. Ancestor
+
+Selects all parent, grandparent, and higher-level ancestors.
+//input[@id='email']/ancestor::form
+
+
+
+4. Descendant
+
+Selects all child, grandchild, and lower-level descendant elements.
+//div[@id='login']/descendant::input
+
+
+
+5. Following
+
+Selects all elements appearing after the current element in document order.
+//input[@id='username']/following::input
+
+
+
+6. Preceding
+
+Selects all elements appearing before the current element in document order, excluding ancestors.
+//input[@id='password']/preceding::input
+
+
+
+7. Following-sibling
+
+Selects all sibling elements appearing after the current element.
+//label[@for='username']/following-sibling::input
+
+
+
+8. Preceding-sibling
+
+Selects all sibling elements appearing before the current element.
+//input[@id='password']/preceding-sibling::label
+
+
+
+9. Self
+
+Selects the current element itself.
+//input[@id='username']/self::input
+
+
+
+10. Descendant-or-self
+
+Selects the current element and all its descendants.
+//div[@id='login']/descendant-or-self::div
+
+
+
+11. Ancestor-or-self
+
+Selects the current element and all its ancestors.
+//input[@id='email']/ancestor-or-self::*
+
+
+
+12. Following-sibling and preceding-sibling
+
+These are both sibling axes and are commonly used to navigate between elements at the same DOM level.
+
+13. Namespace
+
+Selects elements belonging to a specified namespace.
+//namespace::*
+
+
+
+//CSS Selector 
+1.Via class name : class element can be identified by .classname=>
+            1.1 =>  nav.container
+            2.2 =>.orangehrm-login-forgot
+
+2.by element id: #id
+
+2.1 => #CfB_-OtR
+
+
+3.attributes:
+
+4.Navigation:
